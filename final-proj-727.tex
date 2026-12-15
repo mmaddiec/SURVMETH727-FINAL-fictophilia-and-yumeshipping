@@ -1,0 +1,767 @@
+%% template.tex
+%% from
+%% bare_conf.tex
+%% V1.4b
+%% 2015/08/26
+%% by Michael Shell
+%% See:
+%% http://www.michaelshell.org/
+%% for current contact information.
+%%
+%% This is a skeleton file demonstrating the use of IEEEtran.cls
+%% (requires IEEEtran.cls version 1.8b or later) with an IEEE
+%% conference paper.
+%%
+%% Support sites:
+%% http://www.michaelshell.org/tex/ieeetran/
+%% http://www.ctan.org/pkg/ieeetran
+%% and
+%% http://www.ieee.org/
+
+%%*************************************************************************
+%% Legal Notice:
+%% This code is offered as-is without any warranty either expressed or
+%% implied; without even the implied warranty of MERCHANTABILITY or
+%% FITNESS FOR A PARTICULAR PURPOSE!
+%% User assumes all risk.
+%% In no event shall the IEEE or any contributor to this code be liable for
+%% any damages or losses, including, but not limited to, incidental,
+%% consequential, or any other damages, resulting from the use or misuse
+%% of any information contained here.
+%%
+%% All comments are the opinions of their respective authors and are not
+%% necessarily endorsed by the IEEE.
+%%
+%% This work is distributed under the LaTeX Project Public License (LPPL)
+%% ( http://www.latex-project.org/ ) version 1.3, and may be freely used,
+%% distributed and modified. A copy of the LPPL, version 1.3, is included
+%% in the base LaTeX documentation of all distributions of LaTeX released
+%% 2003/12/01 or later.
+%% Retain all contribution notices and credits.
+%% ** Modified files should be clearly indicated as such, including  **
+%% ** renaming them and changing author support contact information. **
+%%*************************************************************************
+
+
+% *** Authors should verify (and, if needed, correct) their LaTeX system  ***
+% *** with the testflow diagnostic prior to trusting their LaTeX platform ***
+% *** with production work. The IEEE's font choices and paper sizes can   ***
+% *** trigger bugs that do not appear when using other class files.       ***                          ***
+% The testflow support page is at:
+% http://www.michaelshell.org/tex/testflow/
+
+\documentclass[conference,final,]{IEEEtran}
+% Some Computer Society conferences also require the compsoc mode option,
+% but others use the standard conference format.
+%
+% If IEEEtran.cls has not been installed into the LaTeX system files,
+% manually specify the path to it like:
+% \documentclass[conference]{../sty/IEEEtran}
+
+
+
+
+
+% Some very useful LaTeX packages include:
+% (uncomment the ones you want to load)
+
+
+% *** MISC UTILITY PACKAGES ***
+%
+%\usepackage{ifpdf}
+% Heiko Oberdiek's ifpdf.sty is very useful if you need conditional
+% compilation based on whether the output is pdf or dvi.
+% usage:
+% \ifpdf
+%   % pdf code
+% \else
+%   % dvi code
+% \fi
+% The latest version of ifpdf.sty can be obtained from:
+% http://www.ctan.org/pkg/ifpdf
+% Also, note that IEEEtran.cls V1.7 and later provides a builtin
+% \ifCLASSINFOpdf conditional that works the same way.
+% When switching from latex to pdflatex and vice-versa, the compiler may
+% have to be run twice to clear warning/error messages.
+
+
+
+
+
+
+% *** CITATION PACKAGES ***
+%
+%\usepackage{cite}
+% cite.sty was written by Donald Arseneau
+% V1.6 and later of IEEEtran pre-defines the format of the cite.sty package
+% \cite{} output to follow that of the IEEE. Loading the cite package will
+% result in citation numbers being automatically sorted and properly
+% "compressed/ranged". e.g., [1], [9], [2], [7], [5], [6] without using
+% cite.sty will become [1], [2], [5]--[7], [9] using cite.sty. cite.sty's
+% \cite will automatically add leading space, if needed. Use cite.sty's
+% noadjust option (cite.sty V3.8 and later) if you want to turn this off
+% such as if a citation ever needs to be enclosed in parenthesis.
+% cite.sty is already installed on most LaTeX systems. Be sure and use
+% version 5.0 (2009-03-20) and later if using hyperref.sty.
+% The latest version can be obtained at:
+% http://www.ctan.org/pkg/cite
+% The documentation is contained in the cite.sty file itself.
+
+
+
+
+
+
+% *** GRAPHICS RELATED PACKAGES ***
+%
+\ifCLASSINFOpdf
+  % \usepackage[pdftex]{graphicx}
+  % declare the path(s) where your graphic files are
+  % \graphicspath{{../pdf/}{../jpeg/}}
+  % and their extensions so you won't have to specify these with
+  % every instance of \includegraphics
+  % \DeclareGraphicsExtensions{.pdf,.jpeg,.png}
+\else
+  % or other class option (dvipsone, dvipdf, if not using dvips). graphicx
+  % will default to the driver specified in the system graphics.cfg if no
+  % driver is specified.
+  % \usepackage[dvips]{graphicx}
+  % declare the path(s) where your graphic files are
+  % \graphicspath{{../eps/}}
+  % and their extensions so you won't have to specify these with
+  % every instance of \includegraphics
+  % \DeclareGraphicsExtensions{.eps}
+\fi
+% graphicx was written by David Carlisle and Sebastian Rahtz. It is
+% required if you want graphics, photos, etc. graphicx.sty is already
+% installed on most LaTeX systems. The latest version and documentation
+% can be obtained at:
+% http://www.ctan.org/pkg/graphicx
+% Another good source of documentation is "Using Imported Graphics in
+% LaTeX2e" by Keith Reckdahl which can be found at:
+% http://www.ctan.org/pkg/epslatex
+%
+% latex, and pdflatex in dvi mode, support graphics in encapsulated
+% postscript (.eps) format. pdflatex in pdf mode supports graphics
+% in .pdf, .jpeg, .png and .mps (metapost) formats. Users should ensure
+% that all non-photo figures use a vector format (.eps, .pdf, .mps) and
+% not a bitmapped formats (.jpeg, .png). The IEEE frowns on bitmapped formats
+% which can result in "jaggedy"/blurry rendering of lines and letters as
+% well as large increases in file sizes.
+%
+% You can find documentation about the pdfTeX application at:
+% http://www.tug.org/applications/pdftex
+
+\usepackage{graphicx}
+
+% *** MATH PACKAGES ***
+%
+\usepackage{amsmath}
+\interdisplaylinepenalty=2500
+%\usepackage{amsmath}
+% A popular package from the American Mathematical Society that provides
+% many useful and powerful commands for dealing with mathematics.
+%
+% Note that the amsmath package sets \interdisplaylinepenalty to 10000
+% thus preventing page breaks from occurring within multiline equations. Use:
+%\interdisplaylinepenalty=2500
+% after loading amsmath to restore such page breaks as IEEEtran.cls normally
+% does. amsmath.sty is already installed on most LaTeX systems. The latest
+% version and documentation can be obtained at:
+% http://www.ctan.org/pkg/amsmath
+
+
+
+
+
+% *** SPECIALIZED LIST PACKAGES ***
+%
+%\usepackage{algorithmic}
+% algorithmic.sty was written by Peter Williams and Rogerio Brito.
+% This package provides an algorithmic environment fo describing algorithms.
+% You can use the algorithmic environment in-text or within a figure
+% environment to provide for a floating algorithm. Do NOT use the algorithm
+% floating environment provided by algorithm.sty (by the same authors) or
+% algorithm2e.sty (by Christophe Fiorio) as the IEEE does not use dedicated
+% algorithm float types and packages that provide these will not provide
+% correct IEEE style captions. The latest version and documentation of
+% algorithmic.sty can be obtained at:
+% http://www.ctan.org/pkg/algorithms
+% Also of interest may be the (relatively newer and more customizable)
+% algorithmicx.sty package by Szasz Janos:
+% http://www.ctan.org/pkg/algorithmicx
+
+
+
+
+% *** ALIGNMENT PACKAGES ***
+%
+%\usepackage{array}
+% Frank Mittelbach's and David Carlisle's array.sty patches and improves
+% the standard LaTeX2e array and tabular environments to provide better
+% appearance and additional user controls. As the default LaTeX2e table
+% generation code is lacking to the point of almost being broken with
+% respect to the quality of the end results, all users are strongly
+% advised to use an enhanced (at the very least that provided by array.sty)
+% set of table tools. array.sty is already installed on most systems. The
+% latest version and documentation can be obtained at:
+% http://www.ctan.org/pkg/array
+
+
+% IEEEtran contains the IEEEeqnarray family of commands that can be used to
+% generate multiline equations as well as matrices, tables, etc., of high
+% quality.
+
+
+
+
+% *** SUBFIGURE PACKAGES ***
+%\ifCLASSOPTIONcompsoc
+%  \usepackage[caption=false,font=normalsize,labelfont=sf,textfont=sf]{subfig}
+%\else
+%  \usepackage[caption=false,font=footnotesize]{subfig}
+%\fi
+% subfig.sty, written by Steven Douglas Cochran, is the modern replacement
+% for subfigure.sty, the latter of which is no longer maintained and is
+% incompatible with some LaTeX packages including fixltx2e. However,
+% subfig.sty requires and automatically loads Axel Sommerfeldt's caption.sty
+% which will override IEEEtran.cls' handling of captions and this will result
+% in non-IEEE style figure/table captions. To prevent this problem, be sure
+% and invoke subfig.sty's "caption=false" package option (available since
+% subfig.sty version 1.3, 2005/06/28) as this is will preserve IEEEtran.cls
+% handling of captions.
+% Note that the Computer Society format requires a larger sans serif font
+% than the serif footnote size font used in traditional IEEE formatting
+% and thus the need to invoke different subfig.sty package options depending
+% on whether compsoc mode has been enabled.
+%
+% The latest version and documentation of subfig.sty can be obtained at:
+% http://www.ctan.org/pkg/subfig
+
+
+
+
+% *** FLOAT PACKAGES ***
+%
+
+%\usepackage{fixltx2e}
+% fixltx2e, the successor to the earlier fix2col.sty, was written by
+% Frank Mittelbach and David Carlisle. This package corrects a few problems
+% in the LaTeX2e kernel, the most notable of which is that in current
+% LaTeX2e releases, the ordering of single and double column floats is not
+% guaranteed to be preserved. Thus, an unpatched LaTeX2e can allow a
+% single column figure to be placed prior to an earlier double column
+% figure.
+% Be aware that LaTeX2e kernels dated 2015 and later have fixltx2e.sty's
+% corrections already built into the system in which case a warning will
+% be issued if an attempt is made to load fixltx2e.sty as it is no longer
+% needed.
+% The latest version and documentation can be found at:
+% http://www.ctan.org/pkg/fixltx2e
+
+
+%\usepackage{stfloats}
+% stfloats.sty was written by Sigitas Tolusis. This package gives LaTeX2e
+% the ability to do double column floats at the bottom of the page as well
+% as the top. (e.g., "\begin{figure*}[!b]" is not normally possible in
+% LaTeX2e). It also provides a command:
+%\fnbelowfloat
+% to enable the placement of footnotes below bottom floats (the standard
+% LaTeX2e kernel puts them above bottom floats). This is an invasive package
+% which rewrites many portions of the LaTeX2e float routines. It may not work
+% with other packages that modify the LaTeX2e float routines. The latest
+% version and documentation can be obtained at:
+% http://www.ctan.org/pkg/stfloats
+% Do not use the stfloats baselinefloat ability as the IEEE does not allow
+% \baselineskip to stretch. Authors submitting work to the IEEE should note
+% that the IEEE rarely uses double column equations and that authors should try
+% to avoid such use. Do not be tempted to use the cuted.sty or midfloat.sty
+% packages (also by Sigitas Tolusis) as the IEEE does not format its papers in
+% such ways.
+% Do not attempt to use stfloats with fixltx2e as they are incompatible.
+% Instead, use Morten Hogholm'a dblfloatfix which combines the features
+% of both fixltx2e and stfloats:
+%
+% \usepackage{dblfloatfix}
+% The latest version can be found at:
+% http://www.ctan.org/pkg/dblfloatfix
+
+
+
+
+% *** PDF, URL AND HYPERLINK PACKAGES ***
+%
+%\usepackage{url}
+% url.sty was written by Donald Arseneau. It provides better support for
+% handling and breaking URLs. url.sty is already installed on most LaTeX
+% systems. The latest version and documentation can be obtained at:
+% http://www.ctan.org/pkg/url
+% Basically, \url{my_url_here}.
+
+
+
+
+% *** Do not adjust lengths that control margins, column widths, etc. ***
+% *** Do not use packages that alter fonts (such as pslatex).         ***
+% There should be no need to do such things with IEEEtran.cls V1.6 and later.
+% (Unless specifically asked to do so by the journal or conference you plan
+% to submit to, of course. )
+
+
+
+%% BEGIN MY ADDITIONS %%
+
+
+\usepackage[unicode=true]{hyperref}
+
+\hypersetup{
+            pdftitle={The Yumeshipping Phenomenon: Topic Modeling of Reddit Posts on r/yumeshipping},
+            pdfkeywords={yumeshipping, sentiment analysis, latent
+dirichlet allocation (lda), reddit, topic modelling},
+            pdfborder={0 0 0},
+            breaklinks=true}
+\urlstyle{same}  % don't use monospace font for urls
+
+% Pandoc toggle for numbering sections (defaults to be off)
+\setcounter{secnumdepth}{0}
+
+
+% tightlist command for lists without linebreak
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+% Pandoc citation processing
+%From Pandoc 3.1.8
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{#1\hfill\break}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{#1}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{#1}\break}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+
+\renewcommand{\IEEEauthorrefmark}[1]{}
+
+%% END MY ADDITIONS %%
+
+
+\hyphenation{op-tical net-works semi-conduc-tor}
+
+\begin{document}
+%
+% paper title
+% Titles are generally capitalized except for words such as a, an, and, as,
+% at, but, by, for, in, nor, of, on, or, the, to and up, which are usually
+% not capitalized unless they are the first or last word of the title.
+% Linebreaks \\ can be used within to get better formatting as desired.
+% Do not put math or special symbols in the title.
+\title{The Yumeshipping Phenomenon: Topic Modeling of Reddit Posts on
+r/yumeshipping}
+
+% author names and affiliations
+% use a multiple column layout for up to three different
+% affiliations
+
+\author{
+
+%% ---- classic IEEETrans wide authors' list ----------------
+\IEEEauthorblockN{
+%% 
+Madison H. Chervenak, B.A.\IEEEauthorrefmark{1}
+%%
+}
+
+\IEEEauthorblockA{\IEEEauthorrefmark{1}
+Institute for Social Research\\
+University of Michigan,
+Ann Arbor, Michigan
+}
+
+%% ----------------------------------------------------------
+
+%% ---- classic IEEETrans one column per institution --------
+ %%
+%% ----------------------------------------------------------
+
+
+
+
+
+%% ---- one column per author, classic/default IEEETrans ----
+
+%% ----------------------------------------------------------
+
+}
+
+% conference papers do not typically use \thanks and this command
+% is locked out in conference mode. If really needed, such as for
+% the acknowledgment of grants, issue a \IEEEoverridecommandlockouts
+% after \documentclass
+
+% for over three affiliations, or if they all won't fit within the width
+% of the page, use this alternative format:
+%
+%\author{\IEEEauthorblockN{Michael Shell\IEEEauthorrefmark{1},
+%Homer Simpson\IEEEauthorrefmark{2},
+%James Kirk\IEEEauthorrefmark{3},
+%Montgomery Scott\IEEEauthorrefmark{3} and
+%Eldon Tyrell\IEEEauthorrefmark{4}}
+%\IEEEauthorblockA{\IEEEauthorrefmark{1}School of Electrical and Computer Engineering\\
+%Georgia Institute of Technology,
+%Atlanta, Georgia 30332--0250\\ Email: see http://www.michaelshell.org/contact.html}
+%\IEEEauthorblockA{\IEEEauthorrefmark{2}Twentieth Century Fox, Springfield, USA\\
+%Email: homer@thesimpsons.com}
+%\IEEEauthorblockA{\IEEEauthorrefmark{3}Starfleet Academy, San Francisco, California 96678-2391\\
+%Telephone: (800) 555--1212, Fax: (888) 555--1212}
+%\IEEEauthorblockA{\IEEEauthorrefmark{4}Tyrell Inc., 123 Replicant Street, Los Angeles, California 90210--4321}}
+
+
+
+
+% use for special paper notices
+%\IEEEspecialpapernotice{(Invited Paper)}
+
+
+
+
+% make the title area
+\maketitle
+
+% As a general rule, do not put math, special symbols or citations
+% in the abstract
+\begin{abstract}
+Final project for SURVMETH 727.
+\end{abstract}
+
+% keywords
+\begin{IEEEkeywords}
+yumeshipping; sentiment analysis; latent dirichlet allocation
+(lda); reddit; topic modelling
+\end{IEEEkeywords}
+
+% use for special paper notices
+
+
+
+% make the title area
+\maketitle
+
+% no keywords
+
+% For peer review papers, you can put extra information on the cover
+% page as needed:
+% \ifCLASSOPTIONpeerreview
+% \begin{center} \bfseries EDICS Category: 3-BBND \end{center}
+% \fi
+%
+% For peerreview papers, this IEEEtran command inserts a page break and
+% creates the second title. It will be ignored for other modes.
+\IEEEpeerreviewmaketitle
+
+
+\section{Introduction}\label{introduction}
+
+Yumeshipping is the act of promoting and/or forming a relationship
+between the self or a self-derived character and a fictional character.
+These fictional characters can be real people or animated characters;
+human or nonhuman. There lives a set of rules and terms that accompanies
+participation in this community.
+
+Many of the attributes associated with engaging in yumeshipping and
+being a member of that community align with the phenomena of three
+similar ideas: fictophilia, fictosexuality, and fictoromance. Rather
+than engaging in automatic processes associated with consuming media
+(Karhulahti and Välisalo 2021), yumeshippers form typically romantic
+(may also be platonic or familial) relationships between
+themselves/their character and the fictional character. This engagement
+takes the form of community discussion, creating (art, shrines, tattoos,
+memes, etc.), writing stories, and celebrating events with their F/O
+(holidays, birthdays, and anniversaries).
+
+\subsection{Five Key Themes of
+Fictophilia}\label{five-key-themes-of-fictophilia}
+
+Five themes were identified by Karhulahti and Välisalo to describe the
+overarching themes identified in an analysis of fictophilic-related
+discussions (Karhulahti and Välisalo 2021). These themes are 1)
+fictophilic paradox, 2) fictophilic stigma, 3) fictophilic behaviors, 4)
+fictophilic asexuality, and 5) fictophilic supernormal stimuli.
+
+\vspace{8pt}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi})}
+\tightlist
+\item
+  \textbf{Fictophilic paradox.} While individuals understand the
+  distinction between reality and fiction, they also acknowledge
+\item
+  \textbf{Fictophilic stigma.} Acknowledgment of the negative
+  stereotypes and stigma surrounding the notion of fictional
+  relationships.
+\item
+  \textbf{Fictophilic behaviors.} Activities performed to deepen the
+  fictophilic relationship. Some of these behaviors are more or less
+  related to visual engagement of their F/O, such as (re-)consuming the
+  original media they appear in, daydreaming, and creating fictional
+  mental scenarios. Other forms of these behaviors can present more
+  physically, such as writing stories, creating or commissioning
+  artistic imagery, building ``shrines,'' and even permanently tying
+  their bodies to their F/O (e.g.~tattooing).
+\item
+  \textbf{Fictophilic asexuality.} Individuals seek companianship
+  through fictional characters because of the difficulty of navigating
+  asexual/aromantic relationships in real life.
+\item
+  \textbf{Fictophilic supernormal stimuli.} Fictional characters are
+  perceived as having characteristics superior to those in real life.
+\end{enumerate}
+
+\subsection{Current Study}\label{current-study}
+
+At present, we aim to analyse whether the five themes of fictophilia,
+stated above, are relevant topics amongst online discussions regarding
+the phenomenon of yumeshupping. More specifically, the following
+question is asked: when using related keywords, will the five themes of
+fictophilia be present in recent discussions on r/yumeshupping using LDA
+topic modeling?
+
+\section{Methods}\label{methods}
+
+\subsection{Data Source}\label{data-source}
+
+The dataset is a collection of 790 Reddit posts and comments in the
+r/yumeshipping subreddit. This data was collected using the
+RedditExtractoR API between 07/01/2026 00:00:00 UTC and 11/01/2026
+23:59:59 UTC. This timeframe was selected due to it being recent, and
+not wanting to overwhelm the data with too much variety in time. By
+doing so, patterns may be missed, and date patterns were not one of the
+aims of this research project. Data collection followed usage of the
+following keywords: ace, asexual, obsession, obsess, obsessive,
+parasocial, real, stigma, stereotype, not normal, normal, mentally ill,
+perfect, never, betray, leave,and breakup. Data were cleaned through
+removing stop words (excluding some negations), links, spoilers,
+Reddit's {[}deleted{]} and {[}removed{]} overlays, and non-alphanumeric
+characters. By excluding such characters and words, it allows for more
+specific topic anlaysis without the hubbub of unnecessary and irrelevant
+phrases or punctuation. Further, comments were all changed to lowercase.
+This allowed for LDA testing to be uniform across words that may have
+originally had varied cases. After cleaning, our dataset contained 713
+unique observations.
+
+To preexamine the data, dplyr's glimpse() function was utilized. This
+allows for quick examination of the data to ensure that the variables
+needed are present and that the data and pre-processing were loaded
+correctly.
+
+The topics were labeled through a mix of manual human and AI labeling.
+First, the topics were provided to UMGPT, along with a background of
+where the data came from. Then, topic titles were reexamined by the
+principal investigator by looking at specific comments to see if the
+topic titles and content lined up. In the end, each topic title was
+altered; the third topic title was completely changed by the author.
+
+\subsection{Statistical Analysis}\label{statistical-analysis}
+
+To examine the main research aim regarding whether the five themes of
+fictophilia were present in r/yumeshipping, Latent Dirichlet Allocation
+(LDA) testing was conducted. This technique identifies central topics
+summarizing the collected Reddit posts and comments. After data cleaning
+(described above), three unique topics were selected. Perplexity and
+divergence plots, along with comment Gamma, supported the selection of
+three topics. While k = 3 and k = 7 were both likely candidates, manual
+examination of the comments found that k = 7 demonstrated too much
+overlap between the topics, finalizing k = 3 as the best fit.
+
+\section{Results}\label{results}
+
+Word clouds one, two, and three, represent word clouds for the three
+topics detected in the LDA testing. Due to the selection of keywords and
+nature of the subreddit, it was assumed that some topics may overlap
+with others; however, three topics were chosen through LDA analysis as
+being unique (perplexity: 1193.875; divergence: 0.517). As shown in
+Figure \ref{fig:topic-distribution}, 297 comments were assigned to Topic
+1, 187 were assigned to Topic 2, and 229 to Topic 3, for a total of 713
+posts and comments. Comments must have originated from r/yumeshipping;
+nothing reposted or from other subreddits.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{topic_distribution.png}
+\caption{Distribution of comments across topics.}
+\label{fig:topic-distribution}
+\end{figure}
+
+\subsection{Topics and Topic Content}\label{topics-and-topic-content}
+
+Topic 1 describes the more broad understanding and discussion of
+fictional relationships, the fictophilic paradox, and the social
+perceptions of those engaged in yumeshipping and identifying with the
+yumeshipping community.
+
+\begin{quote}
+\small
+“Do you think that people who engage with fandoms and enjoy things like shipping characters together or writing fanfic are "parasocial" and mentally ill too [...] why is it different if those feelings are instead manifested as self shipping? Yumeshippers aren't delusional, most of us are fully aware that the characters we love aren't real. We're just having fun, and it's something that makes us happy. And a lot of us have perfectly normal lives and relationships outside of that too. I think it's actually a lot *less* weird than people who get intense crushes on real life celebrities.”
+\end{quote}
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.85\linewidth]{final-proj-727_files/figure-latex/topic-1-cloud-1} 
+
+}
+
+\caption{Fictional Relationships, Fictophilic Paradox, and Social Perceptions (Topic 1) word cloud.}\label{fig:topic-1-cloud}
+\end{figure}
+
+Topic two identifies general themes of love and obsession (among other
+similar romantic attitudes) towards fictional others. This topic also
+includes behaviors individuals engage in as a way to stimulate the
+relationship between themselves and their fictional other, such as
+drawing them, reading or watching media that includes them, and so
+forth. One prominent behavior includes fantasizing or creating
+``headcannons'': traits, behaviors, attitudes, etc. that one believes a
+fictional character has that is typically not demonstrated in the media
+the fictional character belonds to.
+
+\begin{quote}
+\small
+“[...] Barou Shouei [and] Oliver Aiku from Blue Lock: they’re both here because we’re a throuple. I’ve been selfshipping with them for over a year now, in my head we’ve been married since April 8 2026, and they’ve brought me immense comfort [...] I think about them all the time, and I just love them both so much [...] Imo we’re a really good fit, too. They’re truly great for my mental health. Kurokawa Izana from Tokyo Revengers: My oldest [and] longest selfship of 4.5 years now, marriage status for 3.5. He’s been here forever, I love him a ton... Surprisingly (considering canon) we’re very soft together. He’s also helped me a lot, esp. during my earlier selfship days, and I think about and love him a lot. Michael Kaiser from Blue Lock: He’s a complicated one,, We don’t really have a healthy relationship in lore as we’re quite obsessive and co-dependant, but he’s great at filling a niche/being a coping mechanism to live out a toxic dynamic in a way that doesn’t harm me/anyone. I think about him a lot, too. [...] I still read fanfics about them, and have the occasional thought, but they’re at best a crush now [...].”
+\end{quote}
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.85\linewidth]{final-proj-727_files/figure-latex/topic-2-cloud-1} 
+
+}
+
+\caption{Love, Obsession, and Behaviors (Topic 2) word cloud.}\label{fig:topic-2-cloud}
+\end{figure}
+
+Topic three more specifically explores asexuality amongst individuals in
+the yumeshipping community, along with expressions of supernormal
+stimuli regarding fictional characters. These supernormal stimuli are
+beliefs one holds regarding a/multiple fictional character(s) that they
+have perfect characteristics and minimal flaws; they lack the
+instability that accompanies a real-life relationship. Overall,
+characters are perceived as being better than the real thing.
+
+\begin{quote}
+\small
+"I hate that this implies you only have value if you have an irl partner. Like some of us are aromantic asexual. Its why I yumeship. Really I'm demiaroace. And I have trauma, and am trying to get my life together more and more. I am sustaining myself, but not thriving. [...] An irl partner requires love, attention, and potentially money that I do not have right now. I secured my own place, a job, and benefits. I worked my tail off the get here and am trying to keep it. There is NO one coming to help should I falter. Siebren will not chastise me for being fatigued from my chronic illness, nor will he ask to go on expensive dates we can't afford. He will encourage me to lose weight for health, not fit a beauty standard. [...] Siebren doesn't have a mask, I can rest assured he's genuine."
+\end{quote}
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.85\linewidth]{final-proj-727_files/figure-latex/topic-3-cloud-1} 
+
+}
+
+\caption{Asexuality and Supernormal Stimuli (Topic 3) word cloud.}\label{fig:topic-3-cloud}
+\end{figure}
+
+\begin{table}[!t]
+\renewcommand{\arraystretch}{1.3}
+\caption{Topic Comments}
+\label{table_topics}
+\centering
+\begin{tabular}{lll}
+\hline
+Topic 1 & Topic 2 & Topic 3 \\
+\hline
+peopl     & love      & ace      \\
+not       & obsess    & hate     \\
+charact   & not       & perfect  \\
+real      & charact   & i'm      \\
+feel      & normal    & play     \\
+ship      & time      & betray   \\
+love      & yumeship  & not      \\
+person    & start     & asexu    \\
+fiction   & game      & watch    \\
+mental    & lot       & type     \\
+\hline
+\end{tabular}
+\end{table}
+
+As seen in Table 1, some words are duplicated in other topics. Even so,
+they take on an individual meaning within each specific topic.
+Therefore, three topics are recognized by analyzing training and testing
+data under a set seed as being unique.
+
+\section{Discussion}\label{discussion}
+
+Overall, it appears that, while the five themes seem to make an
+appearance in the Reddit r/yumeshipping community, they do not present
+individually. There seem to be overlap between themes, with most
+discussions surrounding general themes and points regarding
+yumeshipping. These findings suggest that there lies much overlap
+between the idea of fictophilia presented by Karhulahti and Välisalo and
+the values, thoughts, and behaviors of yumeshippers. It further proposes
+that fictophilia be considered an umbrella term that the act of
+yumeshipping falls under.
+
+There are a number of limitations associated with the study at hand. To
+begin, data were only collected from the past three months, so any
+trends that may have fluctuated over large periods of time are not
+present. Further, keywords were used to ensure that posts regarding the
+five themes of fictophilia were picked up. Not using any keywords may
+show scholars how much or how little these five themes are present in
+this community. Finally, while this community may be the largest public
+yumeshipping community/discussion forum, it lacks the opinions of others
+in various forums that may demonstrate different patterns of thinking or
+interests.
+
+Future studies into this topic should consider exploring the subreddit
+with a larger timeframe and without keywords. Further, recognizing
+trends pre- and post-COVID may provide insight into whether the concept
+gained popularity in part due to the extensive loneliness and isolation
+people were subjected to during the pandemic, or if it has been a
+steadily growing action and community for some time. Additionally,
+researchers are emplored to further explore how asexuality relates to
+yumeshipping and the broader fictophilia. For example, does being
+asexual predispose individuals to create relationships with fictional
+characters? This topic is underexplored, so, while the aforementioned
+topics are future next steps related to the findings of this paper, any
+proposed discovery into this topic is crucial for further understanding.
+
+\section*{References}\label{references}
+\addcontentsline{toc}{section}{References}
+
+\protect\phantomsection\label{refs}
+\begin{CSLReferences}{1}{1}
+\bibitem[\citeproctext]{ref-kar2021}
+Karhulahti, Veli-Matti, and Tanja Välisalo. 2021. {``Fictosexuality,
+Fictoromance, and Fictophilia: A Qualitative Study of Love and Desire
+for Fictional Characters.''} \emph{Frontiers in Psychology} Volume 11:
+1--12. \url{https://doi.org/10.3389/fpsyg.2020.575427}.
+
+\end{CSLReferences}
+
+\end{document}
+
