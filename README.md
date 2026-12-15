@@ -5,6 +5,7 @@ Here lies my final project for SURVMETH 727: Computing and Data Display. In this
 - final_727_yumeshipping.R - Rstudio code
 - final-proj-727.Rmd - RMD version of paper
 - reddit_comments.csv - Comments pulled from RedditextractoR API
+- lda_reddit_3.rds - k=3 LDA Model
 
 **Final Paper**
 - final-proj-727.pdf - PDF version of paper
