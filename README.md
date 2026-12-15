@@ -2,7 +2,7 @@
 Here lies my final project for SURVMETH 727: Computing and Data Display. In this repository, you will find the following:
 
 **Data Files**
-- final_727_yumeshipping - Rstudio code
+- final_727_yumeshipping.R - Rstudio code
 - final-proj-727.Rmd - RMD version of paper
 - reddit_comments.csv - Comments pulled from RedditextractoR API
 
